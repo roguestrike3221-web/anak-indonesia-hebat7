@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Kerajaan Anak Indonesia Hebat</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #000;
+      padding: 20px;
+      color: #00ffe7;
+    }
+
+    h1 {
+      color: #00ffe7;
+      text-align: center;
+      text-shadow: 0 0 5px #00ffe7;
+    }
+
+    .card {
+      background: #111;
+      border: 2px solid #00ffe7;
+      border-radius: 10px;
+      padding: 20px;
+      max-width: 600px;
+      margin: 20px auto;
+      box-shadow: 0 0 15px rgba(0, 255, 231, 0.3);
+      color: #00ffe7;
+    }
+
+    .card h2 {
+      margin-top: 0;
+    }
+
+    .card ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .card li {
+      margin: 10px 0;
+      padding: 10px;
+      background: #222;
+      border: 1px solid #00ffe7;
+      cursor: pointer;
+    }
+
+    .card li:hover {
+      background: #333;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      font-size: 16px;
+      background-color: #000;
+      color: #00ffe7;
+      border: 1px solid #00ffe7;
+      border-radius: 5px;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: #00ffe7;
+      color: #000;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background: #00ffb3;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Kerajaan Anak Indonesia Hebat</h1>
+
+  <!-- Halaman 0: Daftar Kebiasaan -->
+  <div class="card" id="page0">
+    <h2>✨ 7 Kebiasaan Hebat</h2>
+    <ul>
+      <li>1. Bangun pagi</li>
+      <li>2. Beribadah</li>
+      <li>3. Berolahraga</li>
+      <li>4. Makan makanan bergizi</li>
+      <li>5. Gemar belajar</li>
+      <li>6. Bermasyarakat</li>
+      <li>7. Tidur cepat</li>
+    </ul>
+    <button onclick="nextPage()">Mulai</button>
+  </div>
+
+  <!-- Halaman 1: Nama dan Kelas -->
+  <div class="card hidden" id="page1">
+    <h2>📝 Data Anak Hebat</h2>
+    <input type="text" id="nama" placeholder="Nama lengkap">
+    <select id="kelas">
+      <option value="">Pilih kelas</option>
+      <option value="1">Kelas 1</option>
+      <option value="2">Kelas 2</option>
+      <option value="3">Kelas 3</option>
+      <option value="4">Kelas 4</option>
+      <option value="5">Kelas 5</option>
+      <option value="6">Kelas 6</option>
+    </select>
+    <button onclick="nextPage()">Lanjut</button>
+  </div>
+
+  <!-- Halaman 2–8: Pertanyaan per kebiasaan -->
+  <div class="card hidden" id="page2">
+    <h2>🌅 Bangun Pagi</h2>
+    <p>Apakah kamu sudah bangun pagi hari ini?</p>
+    <input type="text" id="q1a">
+    <p>Pukul berapa kamu bangun?</p>
+    <input type="text" id="q1b">
+    <button onclick="nextPage()">Kirim & Next</button>
+  </div>
+
+  <div class="card hidden" id="page3">
+    <h2>🙏 Beribadah</h2>
+    <p>Apakah kamu sudah beribadah hari ini?</p>
+    <input type="text" id="q2a">
+    <p>Ibadah apa yang kamu lakukan?</p>
+    <input type="text" id="q2b">
+    <button onclick="nextPage()">Kirim & Next</button>
+  </div>
+
+  <div class="card hidden" id="page4">
+    <h2>🏃 Berolahraga</h2>
+    <p>Apakah kamu sudah olahraga hari ini?</p>
+    <input type="text" id="q3a">
+    <p>Olahraga apa yang kamu lakukan?</p>
+    <input type="text" id="q3b">
+    <button onclick="nextPage()">Kirim & Next</button>
+  </div>
+
+  <div class="card hidden" id="page5">
+    <h2>🍽️ Makan Bergizi</h2>
+    <p>Apakah kamu sudah makan makanan bergizi?</p>
+    <input type="text" id="q4a">
+    <p>Makanan apa yang kamu makan?</p>
+    <input type="text" id="q4b">
+    <button onclick="nextPage()">Kirim & Next</button>
+  </div>
+
+  <div class="card hidden" id="page6">
+    <h2>📚 Gemar Belajar</h2>
+    <p>Apakah kamu sudah belajar hari ini?</p>
+    <input type="text" id="q5a">
+    <p>Pelajaran apa yang kamu pelajari?</p>
+    <input type="text" id="q5b">
+    <button onclick="nextPage()">Kirim & Next</button>
+  </div>
+
+  <div class="card hidden" id="page7">
+    <h2>🤝 Bermasyarakat</h2>
+    <p>Apakah kamu sudah membantu orang lain hari ini?</p>
+    <input type="text" id="q6a">
+    <p>Siapa yang kamu bantu?</p>
+    <input type="text" id="q6b">
+    <button onclick="nextPage()">Kirim & Next</button>
+  </div>
+
+  <div class="card hidden" id="page8">
+    <h2>😴 Tidur Cepat</h2>
+    <p>Apakah kamu tidur lebih awal semalam?</p>
+    <input type="text" id="q7a">
+    <p>Pukul berapa kamu tidur?</p>
+    <input type="text" id="q7b">
+    <button onclick="nextPage()">Selesai</button>
+  </div>
+
+  <!-- Halaman 9: Terima Kasih -->
+  <div class="card hidden" id="page9">
+    <h2>🎉 Terima kasih!</h2>
+    <p>Data kamu sudah dikirim. Kamu anak Indonesia hebat!</p>
+  </div>
+
+  <script>
+  let currentPage = 0;
+
+  function nextPage() {
+    // Validasi halaman nama & kelas
+    if (currentPage === 1) {
+      const nama = document.getElementById("nama").value.trim();
+      const kelas = document.getElementById("kelas").value;
+      if (!nama || !kelas) {
+        alert("Nama dan kelas wajib diisi sebelum lanjut!");
+        return;
+      }
+    }
+
+    // Validasi halaman kebiasaan (2–8)
+    if (currentPage >= 2 && currentPage <= 8) {
+      const inputA = document.getElementById(`q${currentPage - 1}a`).value.trim();
+      const inputB = document.getElementById(`q${currentPage - 1}b`).value.trim();
+      if (!inputA || !inputB) {
+        alert("Silakan isi semua pertanyaan sebelum lanjut!");
+        return;
+      }
+    }
+
+    // Lanjut ke halaman berikutnya
+    document.getElementById(`page${currentPage}`).classList.add("hidden");
+    currentPage++;
+    document.getElementById(`page${currentPage}`).classList.remove("hidden");
+  }
+</script>
+</body>
+</html>
